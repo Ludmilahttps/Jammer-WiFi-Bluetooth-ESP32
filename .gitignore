@@ -1,0 +1,32 @@
+_# Arduino/PlatformIO
+.pio/
+.vscode/
+
+# Build files
+*.bin
+*.elf
+*.hex
+*.lst
+*.map
+*.o
+*.obj
+*.sym
+
+# Library files
+/lib/
+/libraries/
+
+# Dependency files
+/node_modules/
+/vendor/
+/build/
+
+# IDE files
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# OS generated files
+.DS_Store
+Thumbs.db
